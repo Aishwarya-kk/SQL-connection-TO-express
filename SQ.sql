@@ -1,0 +1,7 @@
+
+
+
+
+INSERT INTO apps VALUES("AIHSU",100,"KAISG");
+
+SELECT * FROM apps;
